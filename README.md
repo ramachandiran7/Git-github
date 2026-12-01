@@ -288,9 +288,9 @@ cat task-1-*.md
 ## 📈 Progress Tracking
 
 ### **Current Status**
-- ✅ **Completed**: 15 of 100 days
-- ⏳ **Remaining**: 85 days
-- 🎯 **Completion Percentage**: 15%
+- ✅ **Completed**: 22 of 100 days
+- ⏳ **Remaining**: 78 days
+- 🎯 **Completion Percentage**: 22%
 
 ### **Milestones**
 - [ ] **Phase 1**: Linux & System Administration (Days 1-20)
@@ -306,7 +306,7 @@ cat task-1-*.md
 ## 🤝 Community & Collaboration
 
 ### **Connect With Me**
-- 👤 **GitHub**: [@<your-username>](https://github.com/<your-username>)
+- 👤 **GitHub**: [@<Ramachandiran7](https://github.com/ramachandiran7/)
 
 ### **Join the Challenge**
 - ⭐ **Star this repository** to follow along
